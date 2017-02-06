@@ -1,7 +1,13 @@
-Here is at outline for the "interviews". I don't like the word interview, 'cause I'd rather we approach it as a casual chat. That said, in case you'd like to prepare, this is the outline that we'll be following.
+Here is at outline for the "interviews". While technically they are interviews, I'm no expert in these sort of things, so I'd rather think of them as casual conversations. We'll be turning on the cameras and seeing what happens.
 
-## General
-I want to talk about making games, and how game jamming has had an effect you. The goal is to get a bunch of different perspectives.
+Don't worry about fidgeting or making mistakes. The documentary itself will be edited down, and a lot of footage wont get used. 
+
+If you've got a friend to bring along, bring a friend! Again, the goal is casual.
+
+That said, if you'd like to prepare, here's what to expect.
+
+## In Summary
+I want to talk about making games, and how game jamming has had an effect you. The goal for this part is to get a bunch of different perspectives.
 
 ## Ludum Dare: How do you say it?
 Dare vs Dah-ray (vs other). Some like the latin, some don't.
@@ -32,3 +38,12 @@ Where applicable. You might have already answered this.
 
 ## About your Ludum Dare games
 
+
+
+## Info Gathering
+To organize the data, we're going to need to write down some information:
+
+- Name
+- Ludum Dare username/handle
+- e-mail address
+- twitter (as a backup)
