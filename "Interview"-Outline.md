@@ -1,13 +1,13 @@
 Here is at outline for the "interviews". While technically they are interviews, I'm no expert in these sort of things, so I'd rather think of them as casual conversations. We'll be turning on the cameras and seeing what happens.
 
-Don't worry about fidgeting or making mistakes. The documentary itself will be edited down, and a lot of footage wont get used. 
+Again, I want this to be very casual. If you've got a friend to bring along, bring a friend! If you have questions, ask questions. 
 
-If you've got a friend to bring along, bring a friend! Again, the goal is casual.
+If you're "not good on camera", don't worry about it. The documentary itself will be edited down, and a lot of footage wont get used. 
 
-That said, if you'd like to prepare, here's what to expect.
+That said, if you're the kind of person that likes to prepare, here's what to expect:
 
 ## In Summary
-I want to talk about making games, and how game jamming has had an effect you. The goal for this part is to get a bunch of different perspectives.
+I want to talk about making games, and how game jamming has had an effect you. The goal for this part is to get a bunch of different perspectives. We don't exactly know what we're looking for, but I'm better we'll find it by talking.
 
 ## Ludum Dare: How do you say it?
 Dare vs Dah-ray (vs other). Some like the latin, some don't.
