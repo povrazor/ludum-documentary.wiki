@@ -19,8 +19,8 @@ Be it a commercial game, a jam game, or really anything people would recognize y
 
 The goal here is to get some context. Where do you come from? Maybe you're known for a thing (just as Mike is best known for Ludum Dare, and not his games)?
 
-## What is your background?
-* Is game making a career or hobby? (A **serious** hobby? :smile:)
+## What is your background/what do you do?
+* Is game making a career or hobby?
 * Do you come from a non-gaming background?
 * What lead you to games?
 
@@ -37,8 +37,11 @@ Where applicable. You might have already answered this.
 ## What is a favorite (or memorable) Ludum Dare game someone else made?
 If you can think of any. There are a lot of them. :smile:
 
+## About your first jam game
+Be it a Ludum Dare game or otherwise, what was it like making your first jam game?
+
 ## About your Ludum Dare games
-We'll walk through the remaining games, such as your first and latest. Maybe there's a story you remember about making the game.
+We'll walk through your remaining Ludum Dare games, in case there's a story to tell.
 
 ## Info Gathering
 Finally we'll need to write down some information:
