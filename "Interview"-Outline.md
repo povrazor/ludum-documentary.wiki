@@ -17,7 +17,7 @@ The goal here to collect a series of clips of people saying Ludum Dare, in all i
 ## What are you best known for?
 Be it a commercial game, a jam game, or really anything people would recognize you for.
 
-The goal here is to get some context. Where do you come from? Maybe you're known for a thing (just as Mike is best known for Ludum Dare, and not his games)?
+The goal here is to get some context. Where do you come from? Maybe you're known for a thing (just as Mike is best known for Ludum Dare)?
 
 ## What is your background/what do you do?
 * Is game making a career or hobby?
