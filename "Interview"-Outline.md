@@ -1,13 +1,13 @@
 Here is at outline for the "interviews". While technically they are interviews, I'm no expert in these sort of things, so I'd rather think of them as casual conversations. We'll be turning on the cameras and seeing what happens.
 
-Again, I want this to be very casual. If you've got a friend to bring along, bring a friend! If you have questions, ask questions. 
+Again, I want this to be very casual. If you've got a friend to bring along, bring a friend (especially if they know you and your games)! If you have questions, ask questions. As I said, it's a conversation.
 
-If you're "not good on camera", don't worry about it. The documentary itself will be edited down, and a lot of footage wont get used. 
+If you're "not good on camera", don't worry about it. The documentary itself will be edited down, and a lot of footage wont be used. The goal is to get a bunch of different perspectives, so don't worry about having to carry it. Lets turn on some cameras and see what happens.
 
 That said, if you're the kind of person that likes to prepare, here's what to expect:
 
 ## In Summary
-I want to talk about making games, and how game jamming has had an effect you. The goal for this part is to get a bunch of different perspectives. We don't exactly know what we're looking for, but I'm better we'll find it by talking.
+I want to talk about making games, and how game jamming has affected you. Yes the documentary will skew towards Ludum Dare, but we're well aware Ludum Dare is not the only jam around.
 
 ## Ludum Dare: How do you say it?
 Dare vs Dah-ray (vs other). Some like the latin, some don't.
