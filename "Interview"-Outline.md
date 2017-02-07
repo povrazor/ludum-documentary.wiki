@@ -31,8 +31,11 @@ Again, the goal here is context. Not a life story, but a summary. What was the _
 * Was it game jamming that got you started in game making (or pushed you to make/finish something)? 
 * Has game jamming changed how you approach making games? (prototyping, etc)
 
-## What is your best known (or favorite) Ludum Dare game?
+## What is your best known (or favorite) Ludum Dare game you've made?
 Where applicable. You might have already answered this.
+
+## What is a favorite (or memorable) Ludum Dare game someone else made?
+If you can think of any. There are a lot of them. :smile:
 
 ## About your Ludum Dare games
 We'll walk through the remaining games, such as your first or your latest. Maybe there's a story to remember about making the game.
