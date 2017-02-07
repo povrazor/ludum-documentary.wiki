@@ -38,7 +38,7 @@ Where applicable. You might have already answered this.
 If you can think of any. There are a lot of them. :smile:
 
 ## About your Ludum Dare games
-We'll walk through the remaining games, such as your first or your latest. Maybe there's a story to remember about making the game.
+We'll walk through the remaining games, such as your first and latest. Maybe there's a story you remember about making the game.
 
 ## Info Gathering
 Finally we'll need to write down some information:
