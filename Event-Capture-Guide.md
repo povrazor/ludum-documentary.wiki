@@ -2,7 +2,7 @@ Since Ludum Dare is such an unusual event (taking place in bedrooms, offices, sc
 
 If you have good quality equipment, we especially want you filming stuff. But even if you don't, we still may use some of your footage. We are an internet event after all. The vlogging and livestream format is part of who we are. Anything you can do to maximize your video and audio quality will be appreciated.
 
-**REMEMBER:** we may be getting **A LOT** of footage, so anything you can do to help us dig through hours of your footage is greatly appreciated. Bullet point summaries too!
+**REMEMBER:** we may be getting **A LOT** of footage, so anything you can do to help us dig through hours of your footage is greatly appreciated. Bullet point summaries help too!
 
 # Moments to capture
 If you're at an event, or recording yourself, here are some suggestions for things to capture.
