@@ -57,3 +57,5 @@ Not everybody finishes, but everybody comes out of Ludum Dare having learned som
 ### Postmortem
 What went well, what didn't?
 
+### What did you think?
+Did you enjoy yourself? Would you do it again? Any other closing thoughts?
