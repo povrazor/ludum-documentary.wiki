@@ -37,6 +37,8 @@ Where applicable. You might have already answered this.
 ## What is a favorite (or memorable) Ludum Dare game someone else made?
 If you can think of any. There are a lot of them. :smile:
 
+What do you like about it?
+
 ## About your first jam game
 Be it a Ludum Dare game or otherwise, what was it like making your first jam game?
 
