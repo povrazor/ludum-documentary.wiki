@@ -16,6 +16,8 @@ Show how you or others are preparing.
 * Did you have a big meal?
 * Did you get together with friends?
 
+Share your rituals.
+
 ### Battle stations
 Where are you working?
 
