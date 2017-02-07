@@ -1,4 +1,4 @@
-Since Ludum Dare is such an unusual event (taking place in bedrooms, offices, schools, and beyond), filming an event properly isn't easy. So for that we're asking the community to help us capture a Ludum Dare.
+Since Ludum Dare is such an unusual event (taking place in bedrooms, offices, coffee shops, schools, and beyond), filming an event properly isn't easy. So for that we're asking the community to help us capture a Ludum Dare.
 
 If you have good quality equipment, we especially want you filming stuff. But even if you don't, we still may use some of your footage. We are an internet event after all. The vlogging and livestream format is part of who we are. Anything you can do to maximize your video and audio quality will be appreciated.
 
