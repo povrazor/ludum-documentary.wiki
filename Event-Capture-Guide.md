@@ -30,11 +30,14 @@ Some people like to record timelapse videos of of their computer screens. These 
 ### Theme Announcement
 When the theme is announced, record the reaction. If you want to [ham-it-up](https://en.wiktionary.org/wiki/ham_it_up) you can, but we'd like some honest reactions too.
 
-### Theme Idea
+### Game Idea
 Deciding what you're going to do can be an ordeal. Did you come up with a concept you really like? Describe it.
 
 ### B-Roll
 Are there any interesting things about the environment you're working in? Is it a shop on the outside? Do you need climb stairs to a private room? Is the weather outside frightful, or delightful?
+
+### Tragedy
+Did something bad happen? Did the internet or the website go down? Oops!
 
 ### After 12, 24, 36, 48, and 72 hours
 Have you started panicking yet? :smile:
