@@ -31,7 +31,7 @@ Some people like to record timelapse videos of of their computer screens. These 
 When the theme is announced, record the reaction. If you want to [ham-it-up](https://en.wiktionary.org/wiki/ham_it_up) you can, but we'd really like some honest reactions. 
 
 ### Theme Idea
-Deciding what you're going to do can be an ordeal. You can briefly talk about an idea (or your chosen idea).
+Deciding what you're going to do can be an ordeal. Did you come up with a concept you really liked? Describe it.
 
 ### B-Roll
 Are there any interesting things about the environment you're working in? 
