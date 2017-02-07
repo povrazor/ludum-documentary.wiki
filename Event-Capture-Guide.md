@@ -16,6 +16,9 @@ Show how you or others are preparing.
 * Did you have a big meal?
 * Did you get together with friends?
 
+### Battle stations
+Where are you working?
+
 ### Theme predictions
 What themes do you like, don't like, and think will win.
 
