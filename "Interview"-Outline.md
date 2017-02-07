@@ -4,7 +4,7 @@ Again, I want this to be very casual. If you've got a friend to bring along, bri
 
 If you're "not good on camera", don't worry about it. The documentary itself will be edited down, and a lot of footage wont be used. The goal is to get a bunch of different perspectives, so don't worry about having to carry it. Lets turn on some cameras, reminisce about game jamming, and see what happens.
 
-That said, if you're the kind of person that likes to prepare, here's what to expect:
+That said, if you like to prepare, here's what to expect:
 
 ## In Summary
 I want to talk about making games, and how game jamming has affected you. Yes the documentary will skew towards Ludum Dare, but we're well aware Ludum Dare is not the only jam around.
