@@ -7,7 +7,7 @@ If you're "not good on camera", don't worry about it. The documentary itself wil
 That said, if you like to prepare, here's what to expect:
 
 ## In Summary
-I want to talk about making games, and how game jamming has affected you. Yes the documentary will skew towards Ludum Dare, but we're well aware Ludum Dare is not the only jam around.
+I want to talk about making games, and how game jamming has affected you. Yes the documentary will skew towards Ludum Dare, but we're well aware Ludum Dare is not the only jam around. Don't worry about tailoring it for us.
 
 ## Ludum Dare: How do you say it?
 Dare vs Dah-ray (vs other). Some like the latin, some don't.
