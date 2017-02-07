@@ -31,17 +31,14 @@ Again, the goal here is context. Not a life story, but a summary. What was the _
 * Was it game jamming that got you started in game making (or pushed you to make/finish something)? 
 * Has game jamming changed how you approach making games? (prototyping, etc)
 
-
-
 ## What is your best known (or favorite) Ludum Dare game?
 Where applicable. You might have already answered this.
 
 ## About your Ludum Dare games
-
-
+We'll walk through the remaining games, such as your first or your latest. Maybe there's a story to remember about making the game.
 
 ## Info Gathering
-To organize the data, we're going to need to write down some information:
+Finally we'll need to write down some information:
 
 - Name
 - Ludum Dare username/handle
