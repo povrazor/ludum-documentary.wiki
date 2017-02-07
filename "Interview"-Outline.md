@@ -44,7 +44,7 @@ Be it a Ludum Dare game or otherwise, what was it like making your first jam gam
 We'll walk through your remaining Ludum Dare games, in case there's anything to say.
 
 ## Thoughts on Ludum Dare
-**deep breath**, okay, tell me what you really think of Ludum Dare. :wink:
+**<deep breath>**, okay, tell me what you really think of Ludum Dare. :wink:
 
 ## What are you working on?
 Personal projects, side projects, post-LD games, school, or even just enjoying a break until the next big event.
