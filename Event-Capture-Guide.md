@@ -1,9 +1,13 @@
-If you're 
+Since Ludum Dare is such an unusual event (taking place in bedrooms, offices, schools, and beyond), filming an event properly isn't easy. So for that we're asking the community to help us capture a Ludum Dare.
 
-**Remember:** we might getting **A LOT** of these, so anything you can do to help us from digging through hours and hours of footage will be much appreciated.
+If you have good quality equipment, we especially want you filming stuff. But even if you don't, we still might use some of your footage.
+
+**REMEMBER:** we may be getting **A LOT** of footage, so anything you can do to help us dig through hours of your footage is greatly appreciated. Bullet point summaries too!
 
 # Moments to capture
 If you're at an event, or recording yourself, here are some suggestions for things to capture.
+
+You **don't** need to record everything. We also can't guarantee you'll make it in to the final documentary, but here are some moment
 
 ### Setup
 Show how you or others are preparing. 
