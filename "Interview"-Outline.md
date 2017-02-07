@@ -1,4 +1,4 @@
-Here is at outline for the "interviews". While technically they are interviews, I'm no expert in these sort of things, so I'd rather think of them as casual conversations. We'll be turning on the cameras and seeing what happens.
+Here is at outline for the "interviews". While technically they are interviews, I've never really done this, so I'd rather approach them as casual conversations. We'll be turning on the cameras and seeing what happens.
 
 Again, I want this to be very casual. If you've got a friend to bring along, bring a friend (especially if they know you and your games)! If you have questions, ask questions. As I said, it's a conversation.
 
