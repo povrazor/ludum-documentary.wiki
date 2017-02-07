@@ -7,7 +7,7 @@ If you have good quality equipment, we especially want you filming stuff. But ev
 # Moments to capture
 If you're at an event, or recording yourself, here are some suggestions for things to capture.
 
-You **don't** need to record everything. We also can't guarantee you'll make it in to the final documentary, but here are some moment
+You **DON'T** need to record everything. We also can't guarantee your footage will make it in to the documentary, but here are some suggestions for things we will be looking for.
 
 ### Setup
 Show how you or others are preparing. 
