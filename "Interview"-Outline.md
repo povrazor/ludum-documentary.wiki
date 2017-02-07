@@ -1,6 +1,6 @@
 Here is an outline for the "interviews". While technically they are interviews, I've never really done this, so I'd rather approach them as casual conversations. We'll be turning on the cameras and seeing what happens.
 
-Again, I want this to be very casual. If you've got a friend to bring along, bring a friend! Especially if they know you and your games. If you have questions, ask questions. Again, it's a conversation.
+Again, I want this to be casual. If you've got a friend to bring along, bring a friend! Especially if they know you and your games. If you have questions, ask questions. It's a conversation.
 
 If you're "not good on camera", don't worry about it. The documentary itself will be edited down, and a lot of footage wont be used. The goal is to get a bunch of different perspectives, so don't worry about having to carry it. Lets turn on some cameras, reminisce about game jamming, and see what happens.
 
@@ -10,7 +10,7 @@ That said, if you like to prepare, here's what to expect:
 I want to talk about making games, and how game jamming has affected you. Yes the documentary will skew towards Ludum Dare, but we're well aware Ludum Dare is not the only jam around. Don't worry about tailoring it for us. Let's focus on having a good chat instead.
 
 ## Ludum Dare: How do you say it?
-Dare vs Dah-ray (vs other). Some like the latin, some don't.
+Dare vs Dah-ray (vs other). Some like the Latin, some don't.
 
 The goal here to collect a series of clips of people saying Ludum Dare, in all its wonderful permutations.
 
