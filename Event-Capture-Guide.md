@@ -28,7 +28,7 @@ What themes do you like, don't like, and think will win.
 Some people like to record timelapse videos of of their computer screens. These are definitely welcome.
 
 ### Theme Announcement
-When the theme is announced, record the reaction. If you want to [ham-it-up](https://en.wiktionary.org/wiki/ham_it_up) you can, but we'd really like some honest reactions. 
+When the theme is announced, record the reaction. If you want to [ham-it-up](https://en.wiktionary.org/wiki/ham_it_up) you can, but we'd like some honest reactions too.
 
 ### Theme Idea
 Deciding what you're going to do can be an ordeal. Did you come up with a concept you really like? Describe it.
