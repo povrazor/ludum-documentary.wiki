@@ -30,6 +30,9 @@ Are there any interesting things about the environment you're working in?
 ### After 12, 24, 36, 48, and 72 hours
 Have you started panicking yet? :smile:
 
+### Cool bugs
+Did anything crazy happen?
+
 ### Cutting down scope
 What was your game, and what are you changing to meet the deadline
 
