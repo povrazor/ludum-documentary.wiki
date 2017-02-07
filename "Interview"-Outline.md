@@ -28,7 +28,7 @@ Again, the goal here is context. Not a full life story, but a summary. What were
 
 ## How does game jamming fit in to what you do?
 * Are you a regular jam participant? 
-* Was it game jamming that got you started in game making (or pushed you to make/finish something)? 
+* Was it game jamming that got you started in game making (or pushed you to finish something)? 
 * Has game jamming changed how you approach making games? (prototyping, etc)
 
 ## What is your best known (or favorite) Ludum Dare game you've made?
