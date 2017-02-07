@@ -49,7 +49,7 @@ We'll walk through your remaining Ludum Dare games, in case there's anything to 
 `<deep breath>`, okay, tell me what you really think of Ludum Dare. :wink:
 
 ## What are you working on?
-Personal projects, side projects, post-LD games, school, or even just enjoying a break until the next big event.
+Personal projects, side projects, post-LD games, school, or even just enjoying a break until the next big event. Some of us really only have time to make games every few months.
 
 ## Info Gathering
 Finally we'll need to write down some information:
