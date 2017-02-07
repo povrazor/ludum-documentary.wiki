@@ -2,7 +2,7 @@ Here is an outline for the "interviews". While technically they are interviews, 
 
 Again, I want this to be casual. If you've got a friend to bring along, bring a friend! Especially if they know you and your games. If you have questions, ask questions. It's a conversation.
 
-If you're "not good on camera", don't worry about it. The documentary itself will be edited down, and a lot of footage wont be used. The goal is to get a bunch of different perspectives, so don't worry about having to carry it. Lets turn on some cameras, reminisce about game jamming, and see what happens.
+If you're "not good on camera", don't worry about it. The documentary itself will be edited down, and a lot of footage wont necessarily be used. The goal is to get a bunch of different perspectives, and to represent game jamming and the developers that do it well. So lets turn on some cameras, and see what happens.
 
 That said, if you like to prepare, here's what to expect:
 
