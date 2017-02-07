@@ -34,7 +34,7 @@ When the theme is announced, record the reaction. If you want to [ham-it-up](htt
 Deciding what you're going to do can be an ordeal. Did you come up with a concept you really like? Describe it.
 
 ### B-Roll
-Are there any interesting things about the environment you're working in? A shop on the outside, climb some stairs to a private room where people gather?
+Are there any interesting things about the environment you're working in? Is it a shop on the outside? Do you need climb stairs to a private room? Is the weather outside frightful, or delightful?
 
 ### After 12, 24, 36, 48, and 72 hours
 Have you started panicking yet? :smile:
