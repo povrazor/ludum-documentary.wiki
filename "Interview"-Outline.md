@@ -43,6 +43,9 @@ Be it a Ludum Dare game or otherwise, what was it like making your first jam gam
 ## About your Ludum Dare games
 We'll walk through your remaining Ludum Dare games, in case there's a story to tell.
 
+## What are you working on?
+
+
 ## Info Gathering
 Finally we'll need to write down some information:
 
@@ -50,3 +53,4 @@ Finally we'll need to write down some information:
 - Ludum Dare username/handle
 - e-mail address
 - twitter (as a backup)
+- Where in the world you are from/live?
