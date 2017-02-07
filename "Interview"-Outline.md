@@ -24,7 +24,7 @@ The goal here is to get some context. Where do you come from? Maybe you're known
 * Do you come from a non-gaming background?
 * What lead you to games?
 
-Again, the goal here is context. Not a life story, but a summary. What was the _catalyst_ that brought you to games, or perhaps you've always been involved.
+Again, the goal here is context. Not a full life story, but a summary. What were you doing, and what was the _catalyst_ that brought you to games? Perhaps you've always been involved?
 
 ## How does game jamming fit in to what you do?
 * Are you a regular jam participant? 
